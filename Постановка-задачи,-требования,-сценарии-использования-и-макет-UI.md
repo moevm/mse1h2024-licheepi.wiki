@@ -11,3 +11,4 @@
 ## Сценарии использования
 
 ## Макет пользовательского интерфейса
+![](https://raw.githubusercontent.com/wiki/moevm/mse1h2024-licheepi/images/ui.png)
