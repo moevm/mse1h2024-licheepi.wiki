@@ -5,6 +5,6 @@
 <details open>
   <summary>Презентация</summary>
   
-[преза1.pdf](https://github.com/moevm/mse1h2024-licheepi/files/14429610/1.pdf)
+[презентация.pdf](https://github.com/moevm/mse1h2024-licheepi/files/14429610/1.pdf)
 
 </details>
