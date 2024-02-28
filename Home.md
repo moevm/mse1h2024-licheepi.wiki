@@ -2,9 +2,4 @@
 
 ## Итоги итераций
 ### Итерация 1
-<details open>
-  <summary>Презентация</summary>
-  
-[презентация.pdf](https://github.com/moevm/mse1h2024-licheepi/files/14429610/1.pdf)
-
-</details>
+[Презентация 1](https://github.com/moevm/mse1h2024-licheepi/blob/presentations/presentations/%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_1.pdf)
