@@ -30,7 +30,7 @@
 
 ## Команды
 
-- Сборка U-Boot для QEMU: `make uboot`
+- Сборка U-Boot для QEMU через Makefile: `make uboot`
 
 ```bash
 mkdir -p ./artifacts ./build ./repos
