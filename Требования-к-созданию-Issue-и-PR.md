@@ -29,29 +29,29 @@
 
 ### Связанные с типом работы тэги
 Имеются слебующие связанные с типом работы тэги:
-- bug: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/bug), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/bug), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/bug)
-- documentation:[mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/documentation), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/documentation), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/documentation)
-- feature: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/feature), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/feature), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/feature)
-- invalid: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/invalid), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/invalid), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/invalid)
-- research: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/research), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/research), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/research)
+- bug: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/bug), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/bug), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/bug);
+- documentation:[mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/documentation), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/documentation), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/documentation);
+- feature: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/feature), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/feature), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/feature);
+- invalid: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/invalid), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/invalid), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/invalid);
+- research: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/research), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/research), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/research).
 
 Они выставляются в соответствии с типом работы в проекте следующим образом:
-- Тэги feature, invalid, bug ставится для типа Feature в соответствии со смыслом PR
-  - Тэг feature ставится по умолчанию
-  - Тэг invalid ставится, если Issue/PR направлен на исправление несоответствия проекту поставленным требованиям 
-  - Тэг bug ставится, если Issue/PR направлен на исправление любой другой ошибки 
-- Тэг documentation ставится для типов Sprint и Documentation
-- Тэг research ставится для типа Intangible
+- Тэги feature, invalid, bug ставится для типа Feature в соответствии со смыслом PR:
+  - Тэг feature ставится по умолчанию;
+  - Тэг invalid ставится, если Issue/PR направлен на исправление несоответствия проекту поставленным требованиям ;
+  - Тэг bug ставится, если Issue/PR направлен на исправление любой другой ошибки.
+- Тэг documentation ставится для типов Sprint и Documentation;
+- Тэг research ставится для типа Intangible;
 - Для типа Repository management тэги ставятся следующим образом:
-  - По умолчанию Тэг не ставится
-  - Тэг invalid ставится при добавлении нового подрепозитория
-  - Тэг documentation ставится для разработки правил работы с репозиториями
+  - По умолчанию Тэг не ставится;
+  - Тэг invalid ставится при добавлении нового подрепозитория;
+  - Тэг documentation ставится для разработки правил работы с репозиториями.
 
 ### Связанные с версией продукта тэги
 Связанные с версией продукта тэги обязаны соответствовать текущей версии разрабатываемого продукта. В частности:
-- На второй итерации разрабатывается версия v0.1: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/v0.1), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/v0.1), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/v0.1)
-- На третьей итерации разрабатывается версия v0.2: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/v0.2), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/v0.2), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/v0.2)
-- На четвёртой итерации разрабатывается версия v0.3: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/v0.3), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/v0.3), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/v0.3)
+- На второй итерации разрабатывается версия v0.1: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/v0.1), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/v0.1), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/v0.1);
+- На третьей итерации разрабатывается версия v0.2: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/v0.2), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/v0.2), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/v0.2);
+- На четвёртой итерации разрабатывается версия v0.3: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/v0.3), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/v0.3), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/v0.3).
 
 ## Указание проекта
 Все Issue должны быть добавлен к проекту moevm/mse1h2024-licheepi. PR должен быть добавлен к проекту moevm/mse1h2024-licheepi, если он не отклонён или закрыт навсегда, и не должен быть добавлен в обратном случае.
@@ -68,16 +68,19 @@
 
 ## Указание итерации
 В Milestones требуется указать текущую итерацию. Их четыре:
-- Итерация 1
-- Итерация 2
-- Итерация 3
-- Итерация 4
+- Итерация 1;
+- Итерация 2;
+- Итерация 3;
+- Итерация 4.
 
 # Требования к созданию Issue
 ## Права на создание, изменение и закрытие
 Создавать и закрывать Issue имеет право только @oorschnai (Мария Сорочина)
 
 Изменять Issue имеют право только @oorschnai (Мария Сорочина) и @dmitrij-zavrazhin-1304 (Dmitrij Zavražin).
+
+## Описание
+В описании требуется пивести описание поставленной задачи. Затем в качестве *Definition of Done* указать критерии, согласно которым определяется её успешное выполнение.
 
 ## Исполнитель
 В поле Assignee требуется указать исполнителей, у которых будет право делать коммиты и создавать PR, относящиеся к данному Issue.
@@ -90,11 +93,8 @@
 
 Мёржить PR имеет право только @oorschnai (Мария Сорочина).
 
-## Именование
-PR должен быть назван следующим образом:
-> [КОД-ISSUE] Имя PR в свободной форме на русском or in English
-
-В названии PR не должно быть орфографических и грамматических ошибок.
+## Описание
+Для PR описание не требуется.
 
 ## Проверяющие
 Для тех, кто не указан в CODEOWNERS, поле Reviewers обязательно должно соответствовать указанным в нём людям.
