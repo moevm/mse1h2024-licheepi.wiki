@@ -40,4 +40,5 @@ copy ./build/u-boot/u-boot.bin ./artifacts/u-boot.bin
 
 ### **Логирование QEMU**
 Логин: root
+
 Пароля нет
