@@ -36,6 +36,7 @@
 mkdir -p ./artifacts ./build ./repos
 podman build --file uboot.Dockerfile --volume=$(realpath ./build):/build:rw --volume=$(realpath ./repos):/repos:rw --tag licheepi4a-qemu-uboot
 copy ./build/u-boot/u-boot.bin ./artifacts/u-boot.bin
+```
 
 ### **Логирование QEMU**
 Логин: root
