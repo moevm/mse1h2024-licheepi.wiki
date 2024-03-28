@@ -4,7 +4,7 @@
 Все новые Issue и PR должен быть назван следующим образом:
 > [КОД-ISSUE] Имя Issue ли PR в свободной форме на русском or in English
 
-КОД-ISSUE представляет собой обозначенную последовательностью залавных букв область, соответствующую наиболее затрагиваемому связанному с затрагиваемыми областями тэгу, затем дефис, затем порядковый номер Issue в затрагиваемой области.
+КОД-ISSUE представляет собой обозначенную последовательностью заглавных букв область, соответствующую наиболее затрагиваемому связанному с затрагиваемыми областями тэгу, затем дефис, затем порядковый номер Issue в затрагиваемой области.
 
 В названиях Issue и PR не должно быть орфографических и грамматических ошибок.
 
@@ -17,9 +17,9 @@
 ### Связанные с затрагиваемыми областями тэги
 Для Issue, связанные с затрагиваемыми областями тэги должны указывать те компоненты, в которые должны вноситься изменения в процессе реализации поставленной в данном Issue задачи.
 
-Для PR, на первом PR для конкетного Issue связанные с затрагиваемыми областями тэги обязаны совпадать со всеми такими тэгами на issue, если он реализует всю задачу, а в противном случае только те, которые он непосредственно затрагивает. Все последующие PR аналогичным образом идут по второй части правила.
+Для PR, на первом PR для конкретного Issue связанные с затрагиваемыми областями тэги обязаны совпадать со всеми такими тэгами на issue, если он реализует всю задачу, а в противном случае только те, которые он непосредственно затрагивает. Все последующие PR аналогичным образом идут по второй части правила.
 
-Имеются слебующие связанные с затрагиваемыми областями тэги:
+Имеются следующие связанные с затрагиваемыми областями тэги:
 - ci: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/ci), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/ci), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/ci)
 - docker: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/docker), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/docker), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/docker)
 - licheepi4a: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/licheepi4a), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/licheepi4a), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/licheepi4a)
@@ -28,7 +28,7 @@
 - yocto: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/yocto), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/yocto), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/yocto)
 
 ### Связанные с типом работы тэги
-Имеются слебующие связанные с типом работы тэги:
+Имеются следующие связанные с типом работы тэги:
 - bug: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/bug), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/bug), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/bug);
 - documentation:[mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/documentation), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/documentation), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/documentation);
 - feature: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/feature), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/feature), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/feature);
@@ -63,7 +63,7 @@
 - Тип Feature указывается, если Issue/PR связан непосредственно с разработкой проекта, то есть участвует в реализации хотя бы одной фичи на оценивание;
 - Тип Repository management указывается, если Issue/PR связан с управлением репозиториями;
 - Тип Documentation указывается для всех остальных Issue, если они подразумевают добавление хоть чего-то в репозиторий, а также для всех остальных PR;
-- Тип Intangible указывается для всех остальных Issue, в амках которых в репозиторий не добавляется ничего. Он не может быть на PR.
+- Тип Intangible указывается для всех остальных Issue, в рамках которых в репозиторий не добавляется ничего. Он не может быть на PR.
 Если PR относится к Issue, то его тип должен соответствовать типу Issue.
 
 ## Указание итерации
@@ -80,7 +80,7 @@
 Изменять Issue имеют право только @oorschnai (Мария Сорочина) и @dmitrij-zavrazhin-1304 (Dmitrij Zavražin).
 
 ## Описание
-В описании требуется пивести описание поставленной задачи. Затем в качестве **Definition of Done** указать критерии, согласно которым определяется её успешное выполнение.
+В описании требуется привести описание поставленной задачи. Затем в качестве **Definition of Done** указать критерии, согласно которым определяется её успешное выполнение.
 
 ## Исполнитель
 В поле Assignee требуется указать исполнителей, у которых будет право делать коммиты и создавать PR, относящиеся к данному Issue.
@@ -89,7 +89,7 @@
 ## Права на создание, закрытие, и слияние
 Создавать PR имеет право имеет каждый. В том случае, если PR относится к Issue, создавать PR имеет только один из указанных там исполнителей.
 
-Закрывать PR имеет право только создатель PR, а такжже @oorschnai (Мария Сорочина) и @dmitrij-zavrazhin-1304 (Dmitrij Zavražin).
+Закрывать PR имеет право только создатель PR, а также @oorschnai (Мария Сорочина) и @dmitrij-zavrazhin-1304 (Dmitrij Zavražin).
 
 Мёржить PR имеет право только @oorschnai (Мария Сорочина).
 
