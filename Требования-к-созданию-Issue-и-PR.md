@@ -29,7 +29,7 @@
 
 ### Связанные с типом работы тэги
 Имеются следующие связанные с типом работы тэги:
-- bug: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/bug), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/bug), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/bug);
+- improvement: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/improvement), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/improvement), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/improvement);
 - documentation:[mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/documentation), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/documentation), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/documentation);
 - feature: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/feature), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/feature), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/feature);
 - invalid: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/invalid), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/invalid), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/invalid);
@@ -39,7 +39,7 @@
 - Тэги feature, invalid, bug ставится для типа Feature в соответствии со смыслом PR:
   - Тэг feature ставится по умолчанию;
   - Тэг invalid ставится, если Issue/PR направлен на исправление несоответствия проекту поставленным требованиям ;
-  - Тэг bug ставится, если Issue/PR направлен на исправление любой другой ошибки.
+  - Тэг improvement ставится, если Issue/PR направлен на исправление любой другой ошибки.
 - Тэг documentation ставится для типов Sprint и Documentation;
 - Тэг research ставится для типа Intangible;
 - Для типа Repository management тэги ставятся следующим образом:
