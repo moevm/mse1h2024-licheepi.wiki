@@ -31,15 +31,15 @@
 Имеются следующие связанные с типом работы тэги:
 - improvement: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/improvement), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/improvement), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/improvement);
 - documentation:[mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/documentation), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/documentation), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/documentation);
-- feature: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/feature), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/feature), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/feature);
+- implementation: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/implementation), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/implementation), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/implementation);
 - invalid: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/invalid), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/invalid), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/invalid);
 - research: [mse1h2024-licheepi](https://github.com/moevm/mse1h2024-licheepi/labels/research), [mse1h2024-licheepi4a-sdk](https://github.com/moevm/mse1h2024-licheepi4a-sdk/labels/research), [mse1h2024-xuantie-yocto](https://github.com/moevm/mse1h2024-xuantie-yocto/labels/research).
 
 Они выставляются в соответствии с типом работы в проекте следующим образом:
-- Тэги feature, invalid, bug ставится для типа Feature в соответствии со смыслом PR:
-  - Тэг feature ставится по умолчанию;
-  - Тэг invalid ставится, если Issue/PR направлен на исправление несоответствия проекту поставленным требованиям ;
-  - Тэг improvement ставится, если Issue/PR направлен на исправление любой другой ошибки.
+- Тэги implementation, invalid, bug ставится для типа Feature в соответствии со смыслом PR:
+  - Тэг implementation ставится по умолчанию, то есть если Issue/PR направлен на реализацию фичи на оценивание;
+  - Тэг invalid ставится, если Issue/PR направлен на исправление несоответствия проекту поставленным требованиям;
+  - Тэг improvement ставится, если Issue/PR направлен на исправление любой другой ошибки либо внедрение любого не поставленного в требованиях улучшения.
 - Тэг documentation ставится для типов Sprint и Documentation;
 - Тэг research ставится для типа Intangible;
 - Для типа Repository management тэги ставятся следующим образом:
