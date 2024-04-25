@@ -40,7 +40,7 @@ podman build --file uboot.Dockerfile --volume=$(realpath ./build):/build:rw --vo
 copy ./build/u-boot/u-boot.bin ./artifacts/u-boot.bin
 ```
 
-После сборки необходимо ввести логин root, пароля нет
+После сборки необходимо ввести логин root, пароля нет. Подключение по SSH при запущенном `sshd` происходит аналогичным образом.
 
 ### **Логирование**
 Логирование вывода для мониторинга и анализа осуществляется в файл *.log в папке ./logs
